@@ -68,6 +68,7 @@ namespace Gestion_de_Productos
 			this.toolStripButton1.Name = "toolStripButton1";
 			this.toolStripButton1.Size = new System.Drawing.Size(78, 23);
 			this.toolStripButton1.Text = "Gestión";
+			this.toolStripButton1.Click += new System.EventHandler(this.ToolStripButton1Click);
 			// 
 			// toolStripButton2
 			// 
@@ -98,6 +99,7 @@ namespace Gestion_de_Productos
 			this.toolStripButton4.Name = "toolStripButton4";
 			this.toolStripButton4.Size = new System.Drawing.Size(57, 23);
 			this.toolStripButton4.Text = "Salir";
+			this.toolStripButton4.Click += new System.EventHandler(this.ToolStripButton4Click);
 			// 
 			// Form1
 			// 
@@ -105,6 +107,7 @@ namespace Gestion_de_Productos
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(382, 261);
 			this.Controls.Add(this.toolStrip1);
+			this.IsMdiContainer = true;
 			this.Name = "Form1";
 			this.Text = "Form1";
 			this.toolStrip1.ResumeLayout(false);
