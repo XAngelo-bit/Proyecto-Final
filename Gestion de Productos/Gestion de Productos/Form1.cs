@@ -28,5 +28,19 @@ namespace Gestion_de_Productos
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void ToolStripButton4Click(object sender, EventArgs e)
+		{
+			Application.Exit();
+		}
+		
+		void ToolStripButton1Click(object sender, EventArgs e)
+		{
+			Form2 gestion = new Form2();
+			
+			gestion.MdiParent=this;
+			gestion.WindowState=FormWindowState.Maximized;
+			gestion.Show();
+		}
 	}
 }
