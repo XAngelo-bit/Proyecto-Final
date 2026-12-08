@@ -49,7 +49,7 @@ namespace Gestion_de_Productos
 			// label1
 			// 
 			this.label1.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.Location = new System.Drawing.Point(26, 31);
+			this.label1.Location = new System.Drawing.Point(20, 30);
 			this.label1.Name = "label1";
 			this.label1.Size = new System.Drawing.Size(100, 23);
 			this.label1.TabIndex = 0;
@@ -58,7 +58,7 @@ namespace Gestion_de_Productos
 			// label2
 			// 
 			this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label2.Location = new System.Drawing.Point(26, 115);
+			this.label2.Location = new System.Drawing.Point(20, 74);
 			this.label2.Name = "label2";
 			this.label2.Size = new System.Drawing.Size(100, 23);
 			this.label2.TabIndex = 1;
@@ -67,9 +67,9 @@ namespace Gestion_de_Productos
 			// pictureBox1
 			// 
 			this.pictureBox1.Image = ((System.Drawing.Image)(resources.GetObject("pictureBox1.Image")));
-			this.pictureBox1.Location = new System.Drawing.Point(358, 12);
+			this.pictureBox1.Location = new System.Drawing.Point(324, 14);
 			this.pictureBox1.Name = "pictureBox1";
-			this.pictureBox1.Size = new System.Drawing.Size(186, 175);
+			this.pictureBox1.Size = new System.Drawing.Size(165, 158);
 			this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
 			this.pictureBox1.TabIndex = 2;
 			this.pictureBox1.TabStop = false;
@@ -77,24 +77,25 @@ namespace Gestion_de_Productos
 			// txtUsuario
 			// 
 			this.txtUsuario.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.txtUsuario.Location = new System.Drawing.Point(122, 34);
+			this.txtUsuario.Location = new System.Drawing.Point(93, 30);
 			this.txtUsuario.Name = "txtUsuario";
 			this.txtUsuario.Size = new System.Drawing.Size(196, 20);
 			this.txtUsuario.TabIndex = 3;
+			this.txtUsuario.TextChanged += new System.EventHandler(this.TxtUsuarioTextChanged);
 			// 
 			// txtContraseña
 			// 
 			this.txtContraseña.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.txtContraseña.Location = new System.Drawing.Point(122, 118);
+			this.txtContraseña.Location = new System.Drawing.Point(116, 77);
 			this.txtContraseña.Name = "txtContraseña";
 			this.txtContraseña.PasswordChar = '*';
-			this.txtContraseña.Size = new System.Drawing.Size(196, 20);
+			this.txtContraseña.Size = new System.Drawing.Size(173, 20);
 			this.txtContraseña.TabIndex = 4;
 			// 
 			// btnContraseña
 			// 
 			this.btnContraseña.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.btnContraseña.Location = new System.Drawing.Point(189, 263);
+			this.btnContraseña.Location = new System.Drawing.Point(20, 136);
 			this.btnContraseña.Name = "btnContraseña";
 			this.btnContraseña.Size = new System.Drawing.Size(129, 34);
 			this.btnContraseña.TabIndex = 5;
@@ -106,7 +107,7 @@ namespace Gestion_de_Productos
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(551, 309);
+			this.ClientSize = new System.Drawing.Size(501, 184);
 			this.Controls.Add(this.btnContraseña);
 			this.Controls.Add(this.txtContraseña);
 			this.Controls.Add(this.txtUsuario);
@@ -115,7 +116,6 @@ namespace Gestion_de_Productos
 			this.Controls.Add(this.label1);
 			this.Name = "MainForm";
 			this.Text = "Gestion de Productos";
-			//this.Load += new System.EventHandler(this.MainFormLoad);
 			((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
 			this.ResumeLayout(false);
 			this.PerformLayout();
