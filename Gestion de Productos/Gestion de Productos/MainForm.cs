@@ -20,7 +20,7 @@ namespace Gestion_de_Productos
 	/// </summary>
 	public partial class MainForm : Form
 	{
-		private string cadenaConexion =@"Provider=Microsoft.Jet.OLEBD.4.0;Data Source=" + Application.StartupPath + @"\DB.mdb;";
+		private string cadenaConexion=@"Provider=Microsoft.Jet.OLEDB.4.0;Data Source=" + Application.StartupPath + @"\DB.mdb;";
 		
 		public MainForm()
 		{
@@ -46,7 +46,7 @@ namespace Gestion_de_Productos
 				try
 				{
 					conn.Open();
-					string query="SELECT COUNT(*) FROM [Usuarios] WHERE Usuario=? AND Clave=?";
+					string query="SELECT COUNT(*) FROM Usuarios WHERE Usuario=? AND Clave=?";
 					using (OleDbCommand cmd = new OleDbCommand(query, conn))
 					{
 						
@@ -59,6 +59,9 @@ namespace Gestion_de_Productos
 						{
 							MessageBox.Show("!Bienvenido al Sistema, " + txtUsuario.Text + "!","Acceso Correcto", MessageBoxButtons.OK, MessageBoxIcon.Information);
 							
+							Form1 AbrirMenu = new Form1();
+							AbrirMenu.Show();
+							this.Hide();
 							
 						}
 						else
@@ -75,5 +78,10 @@ namespace Gestion_de_Productos
 		}
 		
 		
+		
+		void TxtUsuarioTextChanged(object sender, EventArgs e)
+		{
+			
+		}
 	}
 }
