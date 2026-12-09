@@ -33,7 +33,14 @@ namespace Gestion_de_Productos
 		
 		void ToolStripButton4Click(object sender, EventArgs e)
 		{
-			Application.Exit();
+			DialogResult seguro = MessageBox.Show("Seguro que deseas Cerrar el Programa?","Salir del Programa",MessageBoxButtons.YesNo,MessageBoxIcon.Question);
+			if(seguro == DialogResult.Yes)
+			{
+				Application.Exit();
+			}
+			else{
+				
+			}
 		}
 		
 		void ToolStripButton1Click(object sender, EventArgs e)
