@@ -30,7 +30,8 @@ namespace Gestion_de_Productos
 			InitializeComponent();
 			
 			 txtId.Text = claveSiguiete.ToString();
-        	 txtId.Enabled = false; 
+        	 txtId.Enabled = false;
+        	 CargarDatos();
 			
 			//
 			// TODO: Add constructor code after the InitializeComponent() call.
@@ -39,23 +40,23 @@ namespace Gestion_de_Productos
 		
 		private void CargarDatos()
          {
-             using (OleDbConnection conn = new OleDbConnection(cadenaConexion))
-             {
-                 try
-                 {
-                     conn.Open();
-                     string query="SELECT Id, 'Nombre de Juego', Género, Precio, Descuento FROM Principal";
-                     OleDbDataAdapter da = new OleDbDataAdapter(query, conn);
-                     DataTable dt = new DataTable();
-                     da.Fill(dt);
-                     dgvVideojuegos.DataSource = dt;
-                 }
-                 catch (Exception ex) {
-                     MessageBox.Show("Error al cargar datos:\n"+ ex.Message,"Error Crítico",MessageBoxButtons.OK,MessageBoxIcon.Information);
-                 }
-             }
+         	using (OleDbConnection conn = new OleDbConnection(cadenaConexion))
+            {
+                try
+                {
+                    conn.Open();
+                   	string query = "SELECT [Id], [Nombre de Juego], [Género], [Precio], [Descuento] FROM [Principal]";
+                    OleDbDataAdapter da = new OleDbDataAdapter(query, conn);
+                    DataTable dt = new DataTable();
+                    da.Fill(dt);
+                    dgvVideojuegos.DataSource = dt;
+                }
+                catch (Exception ex) {
+                    MessageBox.Show("Error al cargar datos:\n"+ ex.Message,"Error Crítico",MessageBoxButtons.OK,MessageBoxIcon.Information);
+                }
+            }
                  
-         }
+        }
 		
 		void BtnVolverClick(object sender, EventArgs e)
 		{
@@ -122,8 +123,8 @@ namespace Gestion_de_Productos
 		}
 		void BtnAgregarClick(object sender, EventArgs e)
 		{
-			 if(string.IsNullOrWhiteSpace(txtVideojuego.Text) || string.IsNullOrWhiteSpace(txtGenero.Text)){
-                 MessageBox.Show("Completa Usuario y Contraseña","Aviso",MessageBoxButtons.OK,MessageBoxIcon.Warning);
+			 if(string.IsNullOrWhiteSpace(txtVideojuego.Text) || string.IsNullOrWhiteSpace(txtGenero.Text) || string.IsNullOrWhiteSpace(txtPrecio.Text) || string.IsNullOrWhiteSpace(txtDescuento.Text)){
+                 MessageBox.Show("Completa los Campos","Aviso",MessageBoxButtons.OK,MessageBoxIcon.Warning);
                  return;
              }
              using (OleDbConnection conn = new OleDbConnection(cadenaConexion))
@@ -131,15 +132,15 @@ namespace Gestion_de_Productos
                  try
                  {
                      conn.Open();
-                     string query = "INSERT INTO Principal ('Nombre de Juego', Género, Precio, Descuento) VALUES (?, ?, ?, ?)";
+                     string query = "INSERT INTO [Principal] ([Nombre de Juego], [Género], [Precio], [Descuento]) VALUES (?, ?, ?, ?)";
                      using (OleDbCommand cmd = new OleDbCommand(query, conn))
                      {
-                         cmd.Parameters.AddWithValue("@'Nombre de Juego'", txtVideojuego.Text.Trim());
+                         cmd.Parameters.AddWithValue("@Nombre de Juego", txtVideojuego.Text.Trim());
                          cmd.Parameters.AddWithValue("@Género",txtGenero.Text.Trim());
                          cmd.Parameters.AddWithValue("@Precio",txtPrecio.Text.Trim());
                          cmd.Parameters.AddWithValue("@Descuento",txtDescuento.Text.Trim());
                          cmd.ExecuteNonQuery();
-                         MessageBox.Show("Usuario registrado correctamente","Exito",MessageBoxButtons.OK,MessageBoxIcon.Information);
+                         MessageBox.Show("Videojuego registrado correctamente","Exito",MessageBoxButtons.OK,MessageBoxIcon.Information);
                          Limpiar();
                          CargarDatos();
                      }
@@ -158,7 +159,7 @@ namespace Gestion_de_Productos
              {
                  DataGridViewRow fila = dgvVideojuegos.Rows[e.RowIndex];
                  txtId.Text = fila.Cells["Id"].Value.ToString();
-                 txtVideojuego.Text = fila.Cells["'Nombre de Juego'"].Value.ToString();
+                 txtVideojuego.Text = fila.Cells["Nombre de Juego"].Value.ToString();
                  txtGenero.Text = fila.Cells["Género"].Value.ToString();
                  txtPrecio.Text = fila.Cells["Precio"].Value.ToString();
                  txtDescuento.Text = fila.Cells["Descuento"].Value.ToString();
