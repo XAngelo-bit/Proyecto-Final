@@ -83,5 +83,10 @@ namespace Gestion_de_Productos
 		{
 			
 		}
+		
+		void Button1Click(object sender, EventArgs e)
+		{
+			Application.Exit();
+		}
 	}
 }
