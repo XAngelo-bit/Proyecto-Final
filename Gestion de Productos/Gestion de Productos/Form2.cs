@@ -80,46 +80,104 @@ namespace Gestion_de_Productos
 		
 		void BtnEliminarClick(object sender, EventArgs e)
 		{
-			 if (dgvVideojuegos.SelectedRows.Count>0)
+			   if (dgvVideojuegos.SelectedRows.Count > 0)
+         {
+             DialogResult respuesta = MessageBox.Show("¿Deseas eliminar este videojuego?","Confirmar",MessageBoxButtons.YesNo,MessageBoxIcon.Question);
+ 
+             if (respuesta == DialogResult.Yes)
+         {
+                 int fila = dgvVideojuegos.SelectedRows[0].Index;
+ 
+ 
+                 int id = Convert.ToInt32(dgvVideojuegos.Rows[fila].Cells[0].Value);
+ 
+ 
+             using (OleDbConnection conn = new OleDbConnection(cadenaConexion))
              {
-                 DialogResult respuesta = MessageBox.Show("¿Deseas eliminar este videojuego?", "Confirmar",MessageBoxButtons.YesNo,MessageBoxIcon.Question);
+                 conn.Open();
  
-                 if (respuesta == DialogResult.Yes)
+ 
+                 string query = "DELETE FROM Principal WHERE Id=?";
+ 
+ 
+                 using (OleDbCommand cmd = new OleDbCommand(query, conn))
                  {
-                     dgvVideojuegos.Rows.RemoveAt(dgvVideojuegos.SelectedRows[0].Index);
+                     cmd.Parameters.AddWithValue("@id", id);
  
-                     MessageBox.Show("Videojuego eliminado");
-                     Limpiar();
+ 
+                     cmd.ExecuteNonQuery();
                  }
              }
-             else
-             {
-                 MessageBox.Show("Selecciona un videojuego");
-             }
+ 
+ 
+             dgvVideojuegos.Rows.RemoveAt(fila);
+ 
+ 
+             MessageBox.Show("Videojuego eliminado correctamente");
+ 
+ 
+             Limpiar();
+         }
+     }
+     else
+     {
+         MessageBox.Show("Selecciona un videojuego");
+     }
 		}
 		
 		void BtnEditarClick(object sender, EventArgs e)
 		{
 			if (dgvVideojuegos.SelectedRows.Count > 0)
          {
-             if (txtId.Text == "" || txtVideojuego.Text == "" || txtGenero.Text == "" ||
-                 txtPrecio.Text == "" || txtDescuento.Text == "")
+             if (txtVideojuego.Text == "" || txtGenero.Text == "" || txtPrecio.Text == "" || txtDescuento.Text == "")
          {
-             MessageBox.Show("Completa todos los campos");
+                 MessageBox.Show("Completa todos los campos");
          }
          else
          {
              int fila = dgvVideojuegos.SelectedRows[0].Index;
-             
-              dgvVideojuegos.Rows[fila].Cells[0].Value = txtId.Text;
-              dgvVideojuegos.Rows[fila].Cells[1].Value = txtVideojuego.Text;
-              dgvVideojuegos.Rows[fila].Cells[2].Value = txtGenero.Text;
-              dgvVideojuegos.Rows[fila].Cells[3].Value = txtPrecio.Text;
-              dgvVideojuegos.Rows[fila].Cells[4].Value = txtDescuento.Text  + "%";
-              
-              Limpiar();
-		}
-			}
+ 
+             int id = Convert.ToInt32(dgvVideojuegos.Rows[fila].Cells[0].Value);
+ 
+ 
+             using (OleDbConnection conn = new OleDbConnection(cadenaConexion))
+             {
+                 conn.Open();
+ 
+ 
+                 string query = "UPDATE Principal SET [Nombre de Juego]=?, [Género]=?, Precio=?, Descuento=? WHERE Id=?";
+ 
+ 
+                 using (OleDbCommand cmd = new OleDbCommand(query, conn))
+                 {
+                     cmd.Parameters.AddWithValue("@nombre", txtVideojuego.Text);
+                     cmd.Parameters.AddWithValue("@genero", txtGenero.Text);
+                     cmd.Parameters.AddWithValue("@precio", Convert.ToDecimal(txtPrecio.Text));
+                     cmd.Parameters.AddWithValue("@descuento", Convert.ToDecimal(txtDescuento.Text) / 100);
+                     cmd.Parameters.AddWithValue("@id", id);
+ 
+ 
+                     cmd.ExecuteNonQuery();
+                 }
+             }
+ 
+ 
+             dgvVideojuegos.Rows[fila].Cells[1].Value = txtVideojuego.Text;
+             dgvVideojuegos.Rows[fila].Cells[2].Value = txtGenero.Text;
+             dgvVideojuegos.Rows[fila].Cells[3].Value = txtPrecio.Text;
+             dgvVideojuegos.Rows[fila].Cells[4].Value = txtDescuento.Text + "%";
+ 
+ 
+             MessageBox.Show("Juego actualizado");
+ 
+ 
+             Limpiar();
+         }
+     }
+     else
+     {
+         MessageBox.Show("Selecciona un videojuego");
+     }
 		}
 		void BtnAgregarClick(object sender, EventArgs e)
 		{
