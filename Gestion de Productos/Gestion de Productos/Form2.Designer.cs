@@ -221,6 +221,7 @@ namespace Gestion_de_Productos
 			this.btnBuscar.TabIndex = 15;
 			this.btnBuscar.Text = "Buscar";
 			this.btnBuscar.UseVisualStyleBackColor = false;
+			this.btnBuscar.Click += new System.EventHandler(this.BtnBuscarClick);
 			// 
 			// Form2
 			// 

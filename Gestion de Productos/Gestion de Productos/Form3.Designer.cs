@@ -46,7 +46,7 @@ namespace Gestion_de_Productos
 			// label1
 			// 
 			this.label1.Font = new System.Drawing.Font("Palatino Linotype", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.Location = new System.Drawing.Point(11, 158);
+			this.label1.Location = new System.Drawing.Point(11, 205);
 			this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label1.Name = "label1";
 			this.label1.Size = new System.Drawing.Size(259, 73);
@@ -57,7 +57,7 @@ namespace Gestion_de_Productos
 			// label2
 			// 
 			this.label2.Font = new System.Drawing.Font("Palatino Linotype", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label2.Location = new System.Drawing.Point(11, 134);
+			this.label2.Location = new System.Drawing.Point(11, 169);
 			this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label2.Name = "label2";
 			this.label2.Size = new System.Drawing.Size(123, 24);
@@ -67,7 +67,7 @@ namespace Gestion_de_Productos
 			// label3
 			// 
 			this.label3.Font = new System.Drawing.Font("Palatino Linotype", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label3.Location = new System.Drawing.Point(11, 110);
+			this.label3.Location = new System.Drawing.Point(11, 133);
 			this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label3.Name = "label3";
 			this.label3.Size = new System.Drawing.Size(184, 24);
@@ -77,11 +77,11 @@ namespace Gestion_de_Productos
 			// label4
 			// 
 			this.label4.Font = new System.Drawing.Font("Palatino Linotype", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label4.Location = new System.Drawing.Point(11, 65);
+			this.label4.Location = new System.Drawing.Point(11, 85);
 			this.label4.Name = "label4";
-			this.label4.Size = new System.Drawing.Size(171, 36);
+			this.label4.Size = new System.Drawing.Size(171, 48);
 			this.label4.TabIndex = 3;
-			this.label4.Text = "Metodologias Agiles  Emplea Frameworks";
+			this.label4.Text = "Metodologias Agiles   Emplea Frameworks";
 			// 
 			// label5
 			// 
@@ -97,7 +97,7 @@ namespace Gestion_de_Productos
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(347, 240);
+			this.ClientSize = new System.Drawing.Size(347, 300);
 			this.Controls.Add(this.label5);
 			this.Controls.Add(this.label4);
 			this.Controls.Add(this.label3);

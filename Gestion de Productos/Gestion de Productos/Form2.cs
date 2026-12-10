@@ -233,5 +233,26 @@ namespace Gestion_de_Productos
 		{
 			
 		}
+		
+		
+		void BtnBuscarClick(object sender, EventArgs e)
+		{
+			using (OleDbConnection conn = new OleDbConnection(cadenaConexion))
+			{
+				try
+				{
+					conn.Open();
+					string query = "SELECT [Id], [Nombre de Juego], [Género], [Precio], [Descuento] FROM [Principal] WHERE [Nombre de Juego] LIKE ?";
+					OleDbDataAdapter da = new OleDbDataAdapter(query, conn);
+					da.SelectCommand.Parameters.AddWithValue("@Nombre de Juego", "%" + txtVideojuego.Text.Trim() + "%");
+					DataTable dt = new DataTable();
+					da.Fill(dt);
+					dgvVideojuegos.DataSource = dt;
+				}
+				catch (Exception ex) {
+					MessageBox.Show("Error al cargar datos:\n"+ ex.Message,"Error Crítico",MessageBoxButtons.OK,MessageBoxIcon.Information);
+				}
+			}
+		}
 	}
 }
