@@ -211,7 +211,7 @@ namespace Gestion_de_Productos
              }
 		}
 		
-		void DataGridView1CellClick(object sender, System.Windows.Forms.DataGridViewCellEventArgs e)
+		void dgvVideojuegosCellClick(object sender, System.Windows.Forms.DataGridViewCellEventArgs e)
          {
              if(e.RowIndex >= 0)
              {
@@ -223,5 +223,15 @@ namespace Gestion_de_Productos
                  txtDescuento.Text = fila.Cells["Descuento"].Value.ToString();
              }
          }
+		
+		void Form2Load(object sender, EventArgs e)
+		{
+			
+		}
+		
+		void TxtIdTextChanged(object sender, EventArgs e)
+		{
+			
+		}
 	}
 }
