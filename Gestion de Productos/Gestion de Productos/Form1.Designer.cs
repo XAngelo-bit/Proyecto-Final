@@ -42,6 +42,8 @@ namespace Gestion_de_Productos
 			this.toolStripButton2 = new System.Windows.Forms.ToolStripButton();
 			this.toolStripButton3 = new System.Windows.Forms.ToolStripButton();
 			this.toolStripButton4 = new System.Windows.Forms.ToolStripButton();
+			this.label1 = new System.Windows.Forms.Label();
+			this.label2 = new System.Windows.Forms.Label();
 			this.toolStrip1.SuspendLayout();
 			this.SuspendLayout();
 			// 
@@ -55,7 +57,7 @@ namespace Gestion_de_Productos
 									this.toolStripButton4});
 			this.toolStrip1.Location = new System.Drawing.Point(0, 0);
 			this.toolStrip1.Name = "toolStrip1";
-			this.toolStrip1.Size = new System.Drawing.Size(556, 26);
+			this.toolStrip1.Size = new System.Drawing.Size(741, 31);
 			this.toolStrip1.TabIndex = 1;
 			this.toolStrip1.Text = "toolStrip1";
 			// 
@@ -66,7 +68,7 @@ namespace Gestion_de_Productos
 			this.toolStripButton1.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton1.Image")));
 			this.toolStripButton1.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.toolStripButton1.Name = "toolStripButton1";
-			this.toolStripButton1.Size = new System.Drawing.Size(78, 23);
+			this.toolStripButton1.Size = new System.Drawing.Size(92, 28);
 			this.toolStripButton1.Text = "Gestión";
 			this.toolStripButton1.Click += new System.EventHandler(this.ToolStripButton1Click);
 			// 
@@ -77,7 +79,7 @@ namespace Gestion_de_Productos
 			this.toolStripButton2.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton2.Image")));
 			this.toolStripButton2.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.toolStripButton2.Name = "toolStripButton2";
-			this.toolStripButton2.Size = new System.Drawing.Size(91, 23);
+			this.toolStripButton2.Size = new System.Drawing.Size(110, 28);
 			this.toolStripButton2.Text = "Acerca de";
 			this.toolStripButton2.Click += new System.EventHandler(this.ToolStripButton2Click);
 			// 
@@ -88,7 +90,7 @@ namespace Gestion_de_Productos
 			this.toolStripButton3.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton3.Image")));
 			this.toolStripButton3.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.toolStripButton3.Name = "toolStripButton3";
-			this.toolStripButton3.Size = new System.Drawing.Size(112, 23);
+			this.toolStripButton3.Size = new System.Drawing.Size(138, 28);
 			this.toolStripButton3.Text = "Cerrar Sesión";
 			this.toolStripButton3.Click += new System.EventHandler(this.ToolStripButton3Click);
 			// 
@@ -99,17 +101,43 @@ namespace Gestion_de_Productos
 			this.toolStripButton4.Image = ((System.Drawing.Image)(resources.GetObject("toolStripButton4.Image")));
 			this.toolStripButton4.ImageTransparentColor = System.Drawing.Color.Magenta;
 			this.toolStripButton4.Name = "toolStripButton4";
-			this.toolStripButton4.Size = new System.Drawing.Size(57, 23);
+			this.toolStripButton4.Size = new System.Drawing.Size(66, 28);
 			this.toolStripButton4.Text = "Salir";
 			this.toolStripButton4.Click += new System.EventHandler(this.ToolStripButton4Click);
 			// 
+			// label1
+			// 
+			this.label1.BackColor = System.Drawing.Color.Transparent;
+			this.label1.Font = new System.Drawing.Font("MV Boli", 16.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label1.ForeColor = System.Drawing.SystemColors.Control;
+			this.label1.Location = new System.Drawing.Point(12, 47);
+			this.label1.Name = "label1";
+			this.label1.Size = new System.Drawing.Size(385, 49);
+			this.label1.TabIndex = 3;
+			this.label1.Text = "Bienvenido al Sistema!";
+			// 
+			// label2
+			// 
+			this.label2.BackColor = System.Drawing.Color.Transparent;
+			this.label2.Font = new System.Drawing.Font("MV Boli", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+			this.label2.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
+			this.label2.Location = new System.Drawing.Point(12, 103);
+			this.label2.Name = "label2";
+			this.label2.Size = new System.Drawing.Size(717, 319);
+			this.label2.TabIndex = 4;
+			this.label2.Text = resources.GetString("label2.Text");
+			// 
 			// Form1
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(556, 333);
+			this.ClientSize = new System.Drawing.Size(741, 451);
+			this.Controls.Add(this.label2);
+			this.Controls.Add(this.label1);
 			this.Controls.Add(this.toolStrip1);
+			this.DoubleBuffered = true;
 			this.IsMdiContainer = true;
+			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "Form1";
 			this.Text = "Form1";
 			this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
@@ -118,6 +146,8 @@ namespace Gestion_de_Productos
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
+		private System.Windows.Forms.Label label2;
+		private System.Windows.Forms.Label label1;
 		private System.Windows.Forms.ToolStripButton toolStripButton4;
 		private System.Windows.Forms.ToolStripButton toolStripButton3;
 		private System.Windows.Forms.ToolStripButton toolStripButton2;
