@@ -126,6 +126,7 @@ namespace Gestion_de_Productos
 			this.label2.Size = new System.Drawing.Size(717, 319);
 			this.label2.TabIndex = 4;
 			this.label2.Text = resources.GetString("label2.Text");
+			this.label2.Click += new System.EventHandler(this.Label2Click);
 			// 
 			// Form1
 			// 
