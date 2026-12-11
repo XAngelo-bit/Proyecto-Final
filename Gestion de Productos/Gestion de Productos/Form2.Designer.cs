@@ -54,7 +54,6 @@ namespace Gestion_de_Productos
 			this.lblId = new System.Windows.Forms.Label();
 			this.txtId = new System.Windows.Forms.TextBox();
 			this.btnBuscar = new System.Windows.Forms.Button();
-			this.label5 = new System.Windows.Forms.Label();
 			((System.ComponentModel.ISupportInitialize)(this.dgvVideojuegos)).BeginInit();
 			this.SuspendLayout();
 			// 
@@ -62,7 +61,7 @@ namespace Gestion_de_Productos
 			// 
 			this.label1.BackColor = System.Drawing.Color.Transparent;
 			this.label1.Font = new System.Drawing.Font("Kristen ITC", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label1.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+			this.label1.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
 			this.label1.Location = new System.Drawing.Point(298, 36);
 			this.label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label1.Name = "label1";
@@ -74,7 +73,7 @@ namespace Gestion_de_Productos
 			// 
 			this.label2.BackColor = System.Drawing.Color.Transparent;
 			this.label2.Font = new System.Drawing.Font("Kristen ITC", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label2.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+			this.label2.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
 			this.label2.Location = new System.Drawing.Point(21, 94);
 			this.label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label2.Name = "label2";
@@ -86,7 +85,7 @@ namespace Gestion_de_Productos
 			// 
 			this.label3.BackColor = System.Drawing.Color.Transparent;
 			this.label3.Font = new System.Drawing.Font("Kristen ITC", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label3.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+			this.label3.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
 			this.label3.Location = new System.Drawing.Point(339, 93);
 			this.label3.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label3.Name = "label3";
@@ -98,7 +97,7 @@ namespace Gestion_de_Productos
 			// 
 			this.label4.BackColor = System.Drawing.Color.Transparent;
 			this.label4.Font = new System.Drawing.Font("Kristen ITC", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.label4.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+			this.label4.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
 			this.label4.Location = new System.Drawing.Point(540, 93);
 			this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.label4.Name = "label4";
@@ -126,7 +125,7 @@ namespace Gestion_de_Productos
 			this.btnAgregar.Font = new System.Drawing.Font("Franklin Gothic Demi", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnAgregar.Image = ((System.Drawing.Image)(resources.GetObject("btnAgregar.Image")));
 			this.btnAgregar.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-			this.btnAgregar.Location = new System.Drawing.Point(810, 25);
+			this.btnAgregar.Location = new System.Drawing.Point(798, 34);
 			this.btnAgregar.Margin = new System.Windows.Forms.Padding(4);
 			this.btnAgregar.Name = "btnAgregar";
 			this.btnAgregar.Size = new System.Drawing.Size(114, 56);
@@ -142,7 +141,7 @@ namespace Gestion_de_Productos
 			this.btnEditar.Font = new System.Drawing.Font("Franklin Gothic Demi", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnEditar.Image = ((System.Drawing.Image)(resources.GetObject("btnEditar.Image")));
 			this.btnEditar.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-			this.btnEditar.Location = new System.Drawing.Point(810, 169);
+			this.btnEditar.Location = new System.Drawing.Point(798, 178);
 			this.btnEditar.Margin = new System.Windows.Forms.Padding(4);
 			this.btnEditar.Name = "btnEditar";
 			this.btnEditar.Size = new System.Drawing.Size(114, 56);
@@ -158,7 +157,7 @@ namespace Gestion_de_Productos
 			this.btnEliminar.Font = new System.Drawing.Font("Franklin Gothic Demi", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnEliminar.Image = ((System.Drawing.Image)(resources.GetObject("btnEliminar.Image")));
 			this.btnEliminar.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-			this.btnEliminar.Location = new System.Drawing.Point(810, 247);
+			this.btnEliminar.Location = new System.Drawing.Point(798, 256);
 			this.btnEliminar.Margin = new System.Windows.Forms.Padding(4);
 			this.btnEliminar.Name = "btnEliminar";
 			this.btnEliminar.Size = new System.Drawing.Size(114, 56);
@@ -174,7 +173,7 @@ namespace Gestion_de_Productos
 			this.btnLimpiar.Font = new System.Drawing.Font("Franklin Gothic Demi", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnLimpiar.Image = ((System.Drawing.Image)(resources.GetObject("btnLimpiar.Image")));
 			this.btnLimpiar.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-			this.btnLimpiar.Location = new System.Drawing.Point(810, 98);
+			this.btnLimpiar.Location = new System.Drawing.Point(798, 107);
 			this.btnLimpiar.Margin = new System.Windows.Forms.Padding(4);
 			this.btnLimpiar.Name = "btnLimpiar";
 			this.btnLimpiar.Size = new System.Drawing.Size(114, 56);
@@ -190,7 +189,7 @@ namespace Gestion_de_Productos
 			this.btnVolver.Font = new System.Drawing.Font("Franklin Gothic Demi", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnVolver.Image = ((System.Drawing.Image)(resources.GetObject("btnVolver.Image")));
 			this.btnVolver.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-			this.btnVolver.Location = new System.Drawing.Point(810, 408);
+			this.btnVolver.Location = new System.Drawing.Point(798, 417);
 			this.btnVolver.Margin = new System.Windows.Forms.Padding(4);
 			this.btnVolver.Name = "btnVolver";
 			this.btnVolver.Size = new System.Drawing.Size(114, 56);
@@ -236,7 +235,7 @@ namespace Gestion_de_Productos
 			// 
 			this.lblId.BackColor = System.Drawing.Color.Transparent;
 			this.lblId.Font = new System.Drawing.Font("Kristen ITC", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-			this.lblId.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+			this.lblId.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
 			this.lblId.Location = new System.Drawing.Point(168, 36);
 			this.lblId.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
 			this.lblId.Name = "lblId";
@@ -260,7 +259,7 @@ namespace Gestion_de_Productos
 			this.btnBuscar.Font = new System.Drawing.Font("Franklin Gothic Demi", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
 			this.btnBuscar.Image = ((System.Drawing.Image)(resources.GetObject("btnBuscar.Image")));
 			this.btnBuscar.ImageAlign = System.Drawing.ContentAlignment.TopCenter;
-			this.btnBuscar.Location = new System.Drawing.Point(810, 327);
+			this.btnBuscar.Location = new System.Drawing.Point(798, 336);
 			this.btnBuscar.Margin = new System.Windows.Forms.Padding(4);
 			this.btnBuscar.Name = "btnBuscar";
 			this.btnBuscar.Size = new System.Drawing.Size(114, 56);
@@ -269,22 +268,13 @@ namespace Gestion_de_Productos
 			this.btnBuscar.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
 			this.btnBuscar.UseVisualStyleBackColor = false;
 			// 
-			// label5
-			// 
-			this.label5.BackColor = System.Drawing.Color.Thistle;
-			this.label5.Location = new System.Drawing.Point(778, -6);
-			this.label5.Name = "label5";
-			this.label5.Size = new System.Drawing.Size(169, 787);
-			this.label5.TabIndex = 16;
-			this.label5.Text = "  ";
-			// 
 			// Form2
 			// 
 			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.BackColor = System.Drawing.SystemColors.ButtonHighlight;
+			this.BackColor = System.Drawing.Color.LavenderBlush;
 			this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
-			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
+			this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
 			this.ClientSize = new System.Drawing.Size(943, 534);
 			this.Controls.Add(this.btnBuscar);
 			this.Controls.Add(this.txtId);
@@ -303,7 +293,6 @@ namespace Gestion_de_Productos
 			this.Controls.Add(this.label3);
 			this.Controls.Add(this.label2);
 			this.Controls.Add(this.label1);
-			this.Controls.Add(this.label5);
 			this.DoubleBuffered = true;
 			this.Margin = new System.Windows.Forms.Padding(4);
 			this.Name = "Form2";
@@ -313,7 +302,6 @@ namespace Gestion_de_Productos
 			this.ResumeLayout(false);
 			this.PerformLayout();
 		}
-		private System.Windows.Forms.Label label5;
 		private System.Windows.Forms.Button btnBuscar;
 		private System.Windows.Forms.TextBox txtId;
 		private System.Windows.Forms.Label lblId;

@@ -52,6 +52,8 @@ namespace Gestion_de_Productos
 		    	variable2.MdiParent = this;
 		        variable2.WindowState = FormWindowState.Maximized;
 		        variable2.Show();
+		        label1.Hide();
+		        label2.Hide();
 		    }
 		    else
 		    {
@@ -77,6 +79,8 @@ namespace Gestion_de_Productos
 		    	variable3.MdiParent = this;
 		        variable3.WindowState = FormWindowState.Maximized;
 		        variable3.Show();
+		        label1.Hide();
+		        label2.Hide();
 		    }
 		    else
 		    {
@@ -97,6 +101,11 @@ namespace Gestion_de_Productos
 			MainForm main = new MainForm();
 			main.Show();
 			this.Close();
+		}
+		
+		void Label2Click(object sender, EventArgs e)
+		{
+			
 		}
 		}
 	}
