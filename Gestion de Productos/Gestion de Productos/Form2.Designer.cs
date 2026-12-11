@@ -267,6 +267,7 @@ namespace Gestion_de_Productos
 			this.btnBuscar.Text = "Buscar";
 			this.btnBuscar.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
 			this.btnBuscar.UseVisualStyleBackColor = false;
+			this.btnBuscar.Click += new System.EventHandler(this.BtnBuscarClick);
 			// 
 			// Form2
 			// 
