@@ -28,5 +28,10 @@ namespace Gestion_de_Productos
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void Form3Load(object sender, EventArgs e)
+		{
+			
+		}
 	}
 }
